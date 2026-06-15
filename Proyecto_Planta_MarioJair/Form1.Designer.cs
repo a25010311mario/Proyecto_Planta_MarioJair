@@ -85,7 +85,7 @@
             // pictureBox1
             // 
             this.pictureBox1.Image = global::Proyecto_Planta_MarioJair.Properties.Resources.Portulacaria_afra;
-            this.pictureBox1.Location = new System.Drawing.Point(39, 184);
+            this.pictureBox1.Location = new System.Drawing.Point(39, 154);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(517, 345);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
